@@ -1,0 +1,7 @@
+backups/
+*.log
+.venv/
+__pycache__/
+targets.json
+id_*
+*.pem
