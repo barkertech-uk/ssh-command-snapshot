@@ -1,0 +1,10 @@
+[
+  {
+    "name": "local-ubuntu-lab",
+    "host": "127.0.0.1",
+    "port": 2222,
+    "username": "labuser",
+    "key_path": "C:/path/to/test_key",
+    "command": "uname -a"
+  }
+]
